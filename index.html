@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crownforge Jewellers | Heritage & Craftsmanship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              heritage: {
+                dark: '#1A0F0A',    
+                brown: '#3D241C',   
+                copper: '#B07D62',  
+                gold: '#C19A6B',    
+                parchment: '#F5EBE0', 
+                cream: '#E9D5C3',
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['Montserrat', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F5EBE0;
+        color: #1A0F0A;
+        scroll-behavior: smooth;
+        font-family: 'Montserrat', sans-serif;
+      }
+      
+      .ornate-corner {
+        position: absolute;
+        width: 60px;
+        height: 60px;
+        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0H60V2H2V60H0V0Z' fill='%23C19A6B'/%3E%3Cpath d='M10 10H50V11H11V50H10V10Z' fill='%23C19A6B'/%3E%3Ccircle cx='30' cy='30' r='2' fill='%23C19A6B'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        pointer-events: none;
+      }
+      .corner-tl { top: 10px; left: 10px; }
+      .corner-tr { top: 10px; right: 10px; transform: rotate(90deg); }
+      .corner-bl { bottom: 10px; left: 10px; transform: rotate(-90deg); }
+      .corner-br { bottom: 10px; right: 10px; transform: rotate(180deg); }
+
+      .nav-pill {
+        background: #3D241C;
+        border: 1px solid rgba(193, 154, 107, 0.4);
+        border-radius: 99px;
+        padding: 8px 24px;
+        transition: all 0.3s ease;
+      }
+      .nav-pill:hover {
+        background: #B07D62;
+        border-color: #F5EBE0;
+      }
+
+      .ornate-divider {
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #C19A6B, transparent);
+        margin: 20px 0;
+      }
+
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #1A0F0A; }
+      ::-webkit-scrollbar-thumb { background: #B07D62; }
+      
+      .section-frame {
+        border: 1px solid rgba(193, 154, 107, 0.3);
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

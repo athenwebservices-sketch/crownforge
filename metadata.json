@@ -1,0 +1,7 @@
+{
+  "name": "Crownforge Jewellers",
+  "description": "A premium, luxury eCommerce platform for high-value jewellery, featuring real-time gold pricing, bespoke design requests, and enterprise-grade order management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
